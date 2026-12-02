@@ -2,7 +2,7 @@
   <h2>☕ Hot Chocolate Express</h2>
   <p>Free hot chocolate ordering for your Christmas light show. Visitors order from their phones; your crew manages orders from a separate delivery dashboard.</p>
   <h3>1. Register your show</h3>
-  <p>Create a hosted show with five free orders per day. No personal Cloudflare or Twilio account required. Save the private owner access code in your password manager. This code signs you into Show Administration; a paid license is separate.</p>
+  <p>Create a hosted show with five free orders per day. No personal Cloudflare or Twilio account required. Follow the hosted signup instructions. New shows use verified email and password; earlier shows can migrate from their original owner access code.</p>
   <p><a href="https://hot-chocolate-express.jasonrapp7.workers.dev/start" target="_blank" rel="noopener noreferrer">Register / get started free ↗</a></p>
   <h3>2. Link your show</h3>
   <label for="hcx-url">Paste the public show URL shown after registration:</label><br>
@@ -12,8 +12,8 @@
   <div id="hcx-links" hidden>
     <h3>3. Manage your show</h3>
     <ul>
-      <li><a id="hcx-admin" target="_blank" rel="noopener noreferrer">Show Administration — owner access code required</a></li>
-      <li><a id="hcx-delivery" target="_blank" rel="noopener noreferrer">Delivery Dashboard — staff email and password or owner access code</a></li>
+      <li><a id="hcx-admin" target="_blank" rel="noopener noreferrer">Show Administration — sign in with email and password</a></li>
+      <li><a id="hcx-delivery" target="_blank" rel="noopener noreferrer">Delivery Dashboard — uses your show owner sign-in</a></li>
       <li><a id="hcx-visitor" target="_blank" rel="noopener noreferrer">Visitor ordering page</a></li>
     </ul>
     <h3>Remote Falcon button</h3><p>Copy this HTML into the custom viewer page when you are ready to accept orders.</p>
