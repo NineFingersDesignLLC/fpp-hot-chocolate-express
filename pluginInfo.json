@@ -1,22 +1,22 @@
 {
   "repoName": "fpp-hot-chocolate-express",
-  "name": "Hot Chocolate Express",
+  "name": "Hot Chocolate Express — Personal",
   "author": "NineFingers Design LLC",
-  "description": "Hosted hot chocolate ordering for Christmas light shows with free signup, a delivery dashboard and optional SMS notifications.",
+  "description": "Personal Rapp Family Christmas control panel for hosted hot chocolate orders, delivery and SMS preferences.",
   "homeURL": "https://github.com/NineFingersDesignLLC/fpp-hot-chocolate-express",
   "srcURL": "https://github.com/NineFingersDesignLLC/fpp-hot-chocolate-express.git",
   "bugURL": "https://github.com/NineFingersDesignLLC/fpp-hot-chocolate-express/issues",
   "allowUpdates": 1,
   "releaseNotesStyle": "gitHistory",
   "privacy": {
-    "summary": "This plugin opens a hosted signup and dashboard service in the operator's browser. It does not read FPP playback data, change lighting outputs, collect sensors, store credentials, or expose local FPP remotely.",
+    "summary": "This personal plugin opens the Rapp Family Christmas hosted service in the operator's browser. It does not read FPP playback data, change lighting outputs, collect sensors, store credentials, or expose FPP remotely.",
     "sends": [],
     "collects": [],
     "sensors": [],
     "remoteAccess": "none",
     "systemChanges": [],
     "closedCode": false,
-    "other": "The linked cloud service stores show name, timezone, show configuration, consented mobile number, license requests and guest order information. New owners sign in with email and password after verifying their recovery mobile number by SMS; earlier shows can migrate from the original owner code. The plugin stores no credentials. Guest location is checked but not stored. The cloud registration link is opened by the operator; no automatic transmission from FPP. The public show URL is saved in the operator browser's local storage. Free plan supports five orders per local calendar day; paid annual hosting is optional."
+    "other": "Only public dashboard URLs and copyable visitor button HTML are included. All sign-in and order processing happen on the HTTPS hosted service. The plugin stores no credentials and sends no automatic data. The linked service handles the show settings, order information and consented SMS alerts."
   },
   "versions": [
     {
