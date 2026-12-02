@@ -2,7 +2,7 @@
   <h2>☕ Hot Chocolate Express</h2>
   <p>Free hot chocolate ordering for your Christmas light show. Visitors order from their phones; your crew manages orders from a separate delivery dashboard.</p>
   <h3>1. Register your show</h3>
-  <p>Create a hosted show with five free orders per day. No personal Cloudflare or Twilio account required. Follow the hosted signup instructions. New shows use verified email and password; earlier shows can migrate from their original owner access code.</p>
+  <p>Create a hosted show with five free orders per day. No personal Cloudflare or Twilio account required. Follow the hosted signup instructions. New shows use email/password with SMS verification of their recovery phone; earlier shows can migrate from their original owner access code.</p>
   <p><a href="https://hot-chocolate-express.jasonrapp7.workers.dev/start" target="_blank" rel="noopener noreferrer">Register / get started free ↗</a></p>
   <h3>2. Link your show</h3>
   <label for="hcx-url">Paste the public show URL shown after registration:</label><br>
