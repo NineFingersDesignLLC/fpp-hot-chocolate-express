@@ -16,7 +16,7 @@
     "remoteAccess": "none",
     "systemChanges": [],
     "closedCode": false,
-    "other": "The linked cloud service stores show name, timezone, show configuration, consented mobile number, license requests and guest order information. New owners sign in with verified email and password; earlier shows can migrate from the original owner code. The plugin stores no credentials. Guest location is checked but not stored. The cloud registration link is opened by the operator; no automatic transmission from FPP. The public show URL is saved in the operator browser's local storage. Free plan supports five orders per local calendar day; paid annual hosting is optional."
+    "other": "The linked cloud service stores show name, timezone, show configuration, consented mobile number, license requests and guest order information. New owners sign in with email and password after verifying their recovery mobile number by SMS; earlier shows can migrate from the original owner code. The plugin stores no credentials. Guest location is checked but not stored. The cloud registration link is opened by the operator; no automatic transmission from FPP. The public show URL is saved in the operator browser's local storage. Free plan supports five orders per local calendar day; paid annual hosting is optional."
   },
   "versions": [
     {
