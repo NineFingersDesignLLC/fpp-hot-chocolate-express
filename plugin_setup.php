@@ -11,12 +11,14 @@
     <a href="https://hot-chocolate-express.jasonrapp7.workers.dev/sms-consent" target="_blank" rel="noopener noreferrer" style="display:block;background:#345a80;color:#fff;padding:20px;border-radius:12px;text-decoration:none;"><strong>📱 SMS Preferences</strong><br><small>Manage your consent and notification number.</small></a>
   </div>
   <h3>Remote Falcon button</h3>
-  <p>Copy the visitor URL or button HTML into your Remote Falcon viewer page when ready.</p>
+  <p>Copy the live widget HTML into your Remote Falcon custom viewer page once. The animated hot chocolate button, serving status, next scheduled event and countdown update automatically from your hosted show settings.</p>
   <label for="hcx-url">Visitor URL</label><br>
   <input id="hcx-url" readonly value="https://hot-chocolate-express.jasonrapp7.workers.dev/" style="width:95%;max-width:720px;"><br>
   <button id="hcx-copy-url" type="button" style="margin:8px 0;">Copy visitor URL</button>
-  <label for="hcx-rf">Button HTML</label><br>
-  <textarea id="hcx-rf" readonly rows="4" style="width:95%;max-width:720px;">&lt;a href="https://hot-chocolate-express.jasonrapp7.workers.dev/" target="_blank" rel="noopener noreferrer" style="display:block;background:#a51d2d;color:white;padding:16px;text-align:center;border-radius:12px;font-weight:bold;text-decoration:none"&gt;☕ Request free hot chocolate&lt;/a&gt;</textarea><br>
+  <label for="hcx-rf">Live Remote Falcon widget HTML</label><br>
+  <textarea id="hcx-rf" readonly rows="4" style="width:95%;max-width:720px;">&lt;iframe src="https://hot-chocolate-express.jasonrapp7.workers.dev/rf-widget"
+      title="Hot Chocolate Express availability" width="320" height="155"
+      style="display:block;width:100%;max-width:320px;height:155px;margin:10px auto;border:0;background:transparent"&gt;&lt;/iframe&gt;</textarea><br>
   <button id="hcx-copy-rf" type="button" style="margin:8px 0;">Copy button HTML</button>
   <p id="hcx-message" role="status" style="font-weight:bold;"></p>
   <p><a href="https://hot-chocolate-express.jasonrapp7.workers.dev/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a> · <a href="https://hot-chocolate-express.jasonrapp7.workers.dev/sms-terms" target="_blank" rel="noopener noreferrer">SMS Terms</a></p>
