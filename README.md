@@ -6,7 +6,7 @@ Free FPP integration for the centralized Hot Chocolate Express hosting service. 
 
 1. In FPP, switch to the Developer UI level if necessary, open Content Setup > Plugin Manager, and paste the repository URL `https://github.com/NineFingersDesignLLC/fpp-hot-chocolate-express` in the custom plugin search field.
 2. Install the plugin and open its settings/configuration page.
-3. Click Register / get started free. Choose your show name and timezone on the hosted service, complete verification, enter your email/password, and verify your email. Existing shows can migrate from their original owner access code.
+3. Click Register / get started free. Choose your show name and timezone on the hosted service, complete verification, enter your email/password and recovery phone, and verify the phone by SMS. Existing shows can migrate from their original owner access code.
 4. Copy the public show URL from signup into the plugin. Save. The plugin provides links for show administration, delivery dashboard, visitor orders, and a copyable Remote Falcon button.
 
 This beta targets FPP 9 and newer; live FPP compatibility must be tested before public rollout. The plugin requires no background service or extra packages, and no access to lighting controllers. It does not touch the show network. The cloud service is separate, uses HTTPS and is required for order processing. The public show link is saved per browser, not on the FPP filesystem.
