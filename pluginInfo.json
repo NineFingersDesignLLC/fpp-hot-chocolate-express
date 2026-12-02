@@ -1,0 +1,24 @@
+{
+  "repoName": "fpp-hot-chocolate-express",
+  "name": "Hot Chocolate Express",
+  "author": "NineFingers Design LLC",
+  "description": "Hosted hot chocolate ordering for Christmas light shows with free signup, a delivery dashboard and optional SMS notifications.",
+  "homeURL": "https://github.com/NineFingersDesignLLC/fpp-hot-chocolate-express",
+  "srcURL": "https://github.com/NineFingersDesignLLC/fpp-hot-chocolate-express.git",
+  "bugURL": "https://github.com/NineFingersDesignLLC/fpp-hot-chocolate-express/issues",
+  "allowUpdates": 1,
+  "releaseNotesStyle": "gitHistory",
+  "privacy": {
+    "summary": "This plugin opens a hosted signup and dashboard service in the operator's browser. It does not read FPP playback data, change lighting outputs, collect sensors, store credentials, or expose local FPP remotely.",
+    "sends": [],
+    "collects": [],
+    "sensors": [],
+    "remoteAccess": "none",
+    "systemChanges": [],
+    "closedCode": false,
+    "other": "The linked cloud service stores show name, timezone, show configuration, consented mobile number, license requests and guest order information. A one-time owner code is saved by the operator outside the plugin. Guest location is checked but not stored. The cloud registration link is opened by the operator; no automatic transmission from FPP. The public show URL is saved in the operator browser's local storage. Free plan supports five orders per local calendar day; paid annual hosting is optional."
+  },
+  "versions": [
+    {"minFPPVersion": "9.0", "maxFPPVersion": "0", "branch": "main", "sha": ""}
+  ]
+}
