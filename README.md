@@ -1,20 +1,20 @@
-# Hot Chocolate Express — FPP beta plugin
+# Hot Chocolate Express — Personal FPP plugin
 
-Free FPP integration for the centralized Hot Chocolate Express hosting service. A registered show receives five free orders per local calendar day. An optional annual paid subscription removes the order cap. SMS delivery uses the software owner's Twilio account; no customer Cloudflare or Twilio account needed.
+Personal control panel for Rapp Family Christmas. Customer signup and commercial licensing are paused. This plugin provides shortcuts to the existing hosted personal edition; the Cloudflare Worker and database handle orders, geofencing, serving hours and optional Twilio notifications. It does not run a server on FPP or modify playback.
 
-## Install (beta, not listed in the official directory)
+## Install / update
 
-1. In FPP, switch to the Developer UI level if necessary, open Content Setup > Plugin Manager, and paste the repository URL `https://github.com/NineFingersDesignLLC/fpp-hot-chocolate-express` in the custom plugin search field.
-2. Install the plugin and open its settings/configuration page.
-3. Click Register / get started free. Choose your show name and timezone on the hosted service, complete verification, enter your email/password and recovery phone, and verify the phone by SMS. Existing shows can migrate from their original owner access code.
-4. Copy the public show URL from signup into the plugin. Save. The plugin provides links for show administration, delivery dashboard, visitor orders, and a copyable Remote Falcon button.
+1. Open FPP Content Setup > Plugin Manager.
+2. In Developer UI mode if necessary, use the repository URL `https://github.com/NineFingersDesignLLC/fpp-hot-chocolate-express` for a new installation, or update your existing installation.
+3. Open Content Setup > Hot Chocolate Express.
+4. Select Show Administration, Delivery Dashboard, Visitor Ordering or SMS Preferences. The hosted administrator password is required for administration; the delivery dashboard shares the same hosted sign-in.
 
-This beta targets FPP 9 and newer; live FPP compatibility must be tested before public rollout. The plugin requires no background service or extra packages, and no access to lighting controllers. It does not touch the show network. The cloud service is separate, uses HTTPS and is required for order processing. The public show link is saved per browser, not on the FPP filesystem.
+The page also includes a copyable Remote Falcon visitor URL and button HTML. No account signup, owner code, license key, extra packages or background service is needed. The FPP interface stays on the local network; guest access uses the hosted HTTPS visitor page.
 
-## Privacy
+## Privacy and access
 
-The plugin sends no automatic telemetry and never stores owner credentials. The hosted service handles user-provided show settings, order quantities, optional marshmallows, guest vehicle descriptions and plates, and consented mobile details for notifications; precise visitor coordinates are checked but not retained. Public guest information is not visible to other shows. Only use the remote service for authorized shows. License or billing questions go through Show Administration.
+This plugin stores no credentials, sends no automatic telemetry and has no access to lighting controllers. The hosted service handles order information, consented mobile details and sign-in. See its public Privacy Policy and SMS Terms links in the plugin. The repository is an integration source repository; it contains no Cloudflare or Twilio secrets.
 
 ## License
 
-The lightweight integration plugin is MIT licensed. The hosted service is separately operated by NineFingers Design LLC. Paid service terms are separate.
+MIT — see LICENSE.
